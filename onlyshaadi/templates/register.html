@@ -1,0 +1,22 @@
+{% extends "main.html" %}
+
+{% block body %}
+  <!-- Registration Section -->
+  <section class="register-container">
+    <div class="register-box">
+      <h2>Create Your Account</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <label>
+          <input type="checkbox" required>
+          I agree to the <a href="#">Terms and Conditions</a>
+        </label>
+        <button type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a href="{% url 'login' %}">Login Here</a></p>
+    </div>
+  </section>
+{% endblock %}
